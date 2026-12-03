@@ -871,11 +871,88 @@ html.ptr :focus,html.ptr :focus-visible{outline:none!important}
 </style><style>.hero .cta{align-items:flex-start}.cta .trialcol{display:flex;flex-direction:column;align-items:center}.cta .trialcol .small{margin:8px 0 0}@media (max-width:420px){.cta .trialcol{flex:1 1 100%;align-items:stretch}.cta .trialcol .small{text-align:center}}</style><style>/* only hero "See my books" navy (Julia 28.11) */
 html body .hero .cta a.btn[href="#books"]{background:#2B4272!important;border-color:#2B4272!important;color:#fff!important;box-shadow:0 6px 0 #1B2A4A!important}
 @media (hover:hover){html body .hero .cta a.btn[href="#books"]:hover{background:#3D5A94!important;box-shadow:0 9px 0 #1B2A4A,0 0 0 5px rgba(111,143,196,.28)!important}}
-</style></head>
+</style><style>/* level test + Word of the Day (03.12) */
+.ltsec{background:#fff}
+.lt-grid{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:48px;align-items:start}
+.wotd{position:relative;background:#fff;border:2px solid var(--navy);border-radius:20px;box-shadow:6px 6px 0 var(--coral);padding:26px 26px 22px;margin-top:6px}
+.wotd-h{margin:0 0 14px;font:800 .82rem/1 var(--head),sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--coral-deep)}
+.wotd-body{cursor:pointer}
+.wotd-body p{margin:0}
+.wotd-word{font:800 clamp(1.9rem,3vw,2.4rem)/1.1 var(--head),sans-serif;color:var(--navy);overflow-wrap:anywhere}
+.wotd-ipa{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;margin:10px 0 14px!important;color:var(--ink2)}
+.wotd-pos{background:var(--peach);color:var(--ink);border-radius:999px;padding:4px 12px;font:700 .85rem/1.2 var(--body)}
+.wotd-mean{color:var(--text);font-weight:700}
+.wotd-ex{color:var(--ink2);font-style:italic;margin-top:8px!important}
+.wotd-next{appearance:none;margin-top:18px;min-height:44px;padding:0 20px;border-radius:999px;border:1.5px solid var(--navy);background:#fff;color:var(--navy);font:700 1rem/1 var(--body);cursor:pointer}
+.wotd-next:hover{background:var(--peach)}
+.lt .h2{margin-bottom:18px}
+.lt-intro{color:var(--ink2);margin:0 0 22px;max-width:56ch}
+.lt-top{display:flex;justify-content:space-between;align-items:center;color:var(--ink2);font-weight:700}
+.lt-lv{background:var(--peach);color:var(--ink);border-radius:999px;padding:4px 12px;font:700 .85rem/1.2 var(--head),sans-serif}
+.lt-bar{height:8px;border-radius:8px;background:var(--band);margin:10px 0 20px;overflow:hidden}
+.lt-bar i{display:block;height:100%;background:var(--coral);border-radius:8px;transition:width .3s ease}
+.lt-q{font:700 1.3rem/1.4 var(--head),sans-serif;color:var(--navy);margin:0 0 16px;outline:0}
+.lt-gap{color:var(--coral-deep)}
+.lt-opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.lt-opt{appearance:none;display:flex;align-items:center;gap:12px;text-align:left;min-height:54px;padding:10px 14px;border:1.5px solid var(--line);border-radius:14px;background:#fff;color:var(--text);font:600 1rem/1.3 var(--body);cursor:pointer}
+.lt-opt:hover:not(:disabled){border-color:var(--navy)}
+.lt-opt:disabled{cursor:default}
+.lt-l{flex:none;display:inline-grid;place-items:center;width:28px;height:28px;border-radius:50%;background:var(--band);color:var(--navy);font:800 .85rem/1 var(--head),sans-serif}
+.lt-opt.is-right{border-color:#2E8B57;background:#EAF6EF}
+.lt-opt.is-right .lt-l{background:#2E8B57;color:#fff}
+.lt-opt.is-wrong{border-color:var(--coral-deep);background:var(--peach)}
+.lt-opt.is-wrong .lt-l{background:var(--coral-deep);color:#fff}
+.lt-fb:empty{display:none}
+.lt-fb{margin-top:18px}
+.lt-verdict{margin:0;font:800 1.05rem/1.3 var(--head),sans-serif}
+.lt-verdict.ok{color:#23744A}.lt-verdict.no{color:#C24A35}
+.lt-why{margin:6px 0 16px;color:var(--text)}
+.lt-res{outline:0}
+.lt-res-head{display:flex;align-items:center;gap:18px}
+.lt-badge{flex:none;display:grid;place-items:center;min-width:84px;height:84px;padding:0 10px;border-radius:999px;background:var(--coral);color:var(--navy);font:800 1.6rem/1 var(--head),sans-serif;white-space:nowrap}
+.lt-res-t{margin:0;font:800 1.25rem/1.3 var(--head),sans-serif;color:var(--navy)}
+.lt-score{margin:4px 0 0;color:var(--ink2)}
+.lt-advice{margin:18px 0 0}
+.lt-sub{margin:20px 0 10px;font:700 1rem/1.3 var(--head),sans-serif;color:var(--navy)}
+.lt-books{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.lt-book{appearance:none;width:100%;display:flex;align-items:center;gap:14px;text-align:left;padding:8px 12px 8px 8px;border:1.5px solid var(--line);border-radius:14px;background:#fff;color:var(--text);font:inherit;cursor:pointer}
+.lt-book:hover{border-color:var(--navy)}
+.lt-book img{flex:none;width:56px;height:72px;object-fit:cover;border-radius:6px;background:var(--band)}
+.lt-book b{display:block;font:700 1rem/1.3 var(--head),sans-serif;color:var(--navy)}
+.lt-book small{display:block;color:var(--ink2);font-size:.92rem;margin-top:2px}
+.lt-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.lt-note{margin:16px 0 0;color:var(--ink2)}
+.lt-again{appearance:none;margin-top:10px;padding:10px 0;min-height:44px;border:0;background:none;color:var(--navy);font:700 1rem/1 var(--body);text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+.foot-legal{margin-top:6px}.foot-legal span{white-space:nowrap}
+@media (max-width:860px){
+ .lt-grid{grid-template-columns:1fr;gap:36px}
+ .wotd{order:-1;margin-top:0}
+
+}
+@media (max-width:560px){
+ .lt-opts{grid-template-columns:1fr}
+ .lt-cta .btn,.lt-cta .btn2{flex:1 1 100%;justify-content:center}
+ .lt-badge{min-width:68px;height:68px;font-size:1.3rem}
+}
+/* 1001–1199px: six menu items do not fit on one line in every language, so the extra item shows from 1200px up and in the phone menu */
+@media (min-width:1001px) and (max-width:1199px){#mainnav a[href="#level-test"]{display:none}}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"Person","@id":"https://juliamirkuenglish.com/#person","name":"Iuliia Mirku","alternateName":"Julia Mirku","jobTitle":"English Language Trainer","url":"https://juliamirkuenglish.com/","email":"mailto:mirkujulia@gmail.com","image":"https://juliamirkuenglish.com/img/portrait.png","knowsLanguage":"en","description":"Online one-to-one English lessons for adults: Business English, Cambridge exam preparation, General English and speaking fluency. Workbooks and graded readers.",
+"makesOffer":[
+{"@type":"Offer","itemOffered":{"@type":"Service","name":"Business English","serviceType":"Online one-to-one English lessons"}},
+{"@type":"Offer","itemOffered":{"@type":"Service","name":"Cambridge Exam Preparation","serviceType":"Online one-to-one English lessons","description":"C1 Advanced (CAE), B2 First (FCE), B1 Preliminary (PET) and A2 Key (KET)"}},
+{"@type":"Offer","itemOffered":{"@type":"Service","name":"General English and speaking fluency","serviceType":"Online one-to-one English lessons"}}]},
+{"@type":"Organization","@id":"https://juliamirkuenglish.com/#business","name":"Iuliia Mirku","description":"Sole proprietorship (Einzelunternehmen), Commercial Register of the Canton of St. Gallen","url":"https://juliamirkuenglish.com/","email":"mailto:mirkujulia@gmail.com","founder":{"@id":"https://juliamirkuenglish.com/#person"},"identifier":{"@type":"PropertyValue","propertyID":"UID","value":"CHE-362.071.306"}},
+{"@type":"WebSite","@id":"https://juliamirkuenglish.com/#website","url":"https://juliamirkuenglish.com/","name":"Julia Mirku — English Language Trainer","inLanguage":"en-GB","publisher":{"@id":"https://juliamirkuenglish.com/#business"}}
+]}
+</script>
+</head>
 <body id="top">
 <header><div class="wrap">
   <a class="brand" href="#top">Julia Mirku</a>
-  <nav aria-label="Main" id="mainnav"><a href="#about" data-i18n="nav_about">About</a><a href="#services" data-i18n="nav_services">Services</a><a href="#reviews" data-i18n="nav_reviews">Reviews</a><a href="#books" data-i18n="nav_books">Books</a><a href="#contact" data-i18n="nav_contact">Contact</a></nav>
+  <nav aria-label="Main" id="mainnav"><a href="#about" data-i18n="nav_about">About</a><a href="#services" data-i18n="nav_services">Services</a><a href="#reviews" data-i18n="nav_reviews">Reviews</a><a href="#level-test" data-i18n="nav_test">Level test</a><a href="#books" data-i18n="nav_books">Books</a><a href="#contact" data-i18n="nav_contact">Contact</a></nav>
   <a class="hbtn" href="#contact" data-i18n="hdr_cta">Book a free trial</a><button class="mnav-btn" type="button" aria-expanded="false" aria-controls="mainnav" aria-label="Menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="l1" d="M4 7h16"/><path class="l2" d="M4 12h16"/><path class="l3" d="M4 17h16"/></svg></button>
   <div class="langs" id="langs" role="group" aria-label="Language"><button data-lang="en" class="on">EN</button><button data-lang="de">DE</button><button data-lang="fr">FR</button><button data-lang="es">ES</button><button data-lang="it">IT</button><button data-lang="ru">RU</button></div>
 </div></header>
@@ -894,6 +971,17 @@ html body .hero .cta a.btn[href="#books"]{background:#2B4272!important;border-co
   <div class="visual"><div class="cut"><img src="img/portrait.png" alt="Julia Mirku"></div></div>
 </div></section>
 <div class="ribbonrun" aria-hidden="true"><div class="ribbonrun-track"><span data-i18n="svc_be_t">Business English</span><i></i><span data-i18n="svc_cae_t">Cambridge Exam Preparation</span><i></i><span data-i18n="svc_ge_t">General English and speaking fluency</span><i></i><span data-i18n="rib_own">My own workbooks and stories</span><i></i><span data-i18n="svc_be_t">Business English</span><i></i><span data-i18n="svc_cae_t">Cambridge Exam Preparation</span><i></i><span data-i18n="svc_ge_t">General English and speaking fluency</span><i></i><span data-i18n="rib_own">My own workbooks and stories</span><i></i><span data-i18n="svc_be_t">Business English</span><i></i><span data-i18n="svc_cae_t">Cambridge Exam Preparation</span><i></i><span data-i18n="svc_ge_t">General English and speaking fluency</span><i></i><span data-i18n="rib_own">My own workbooks and stories</span><i></i><span data-i18n="svc_be_t">Business English</span><i></i><span data-i18n="svc_cae_t">Cambridge Exam Preparation</span><i></i><span data-i18n="svc_ge_t">General English and speaking fluency</span><i></i><span data-i18n="rib_own">My own workbooks and stories</span><i></i></div></div>
+<section id="level-test" class="ltsec"><div class="wrap lt-grid">
+  <aside class="wotd" id="wotd" aria-labelledby="wotd-h">
+    <p class="wotd-h" id="wotd-h">Word of the Day</p>
+    <div class="wotd-body" aria-live="polite"><p class="wotd-word">cosy</p></div>
+    <button type="button" class="wotd-next">Next word <span aria-hidden="true">→</span></button>
+  </aside>
+  <div class="lt" id="lt">
+    <h2 class="h2">What’s your level of English?</h2>
+    <div class="lt-stage"><p class="lt-intro">Eight quick questions, from beginner to advanced.</p></div>
+  </div>
+</div></section>
 <section class="results">
   <div class="wrap">
     <h2 class="h2" data-i18n="results_heading">My students have</h2>
@@ -1563,7 +1651,7 @@ html body .hero .cta a.btn[href="#books"]{background:#2B4272!important;border-co
   </div>
 </section>
 </main>
-<footer class="foot"><div class="wrap" data-i18n="footer_note">Julia Mirku · English teacher · Online, worldwide</div></footer>
+<footer class="foot"><div class="wrap" data-i18n="footer_note">Julia Mirku · English teacher · Online, worldwide</div><div class="wrap foot-legal" translate="no"><span>Iuliia Mirku</span> · <span>Sole proprietorship (Einzelunternehmen)</span> · <span>Commercial Register, Canton of St. Gallen</span> · <span>UID CHE-362.071.306</span></div></footer>
 <dialog class="lb" id="lb" aria-label="Certificate"><button class="lb-close" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button><img src="" alt=""></dialog>
 <dialog id="dlg" aria-labelledby="dlg-title"><button class="close" id="dlg-close" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button><div class="sheet" id="sheet"></div></dialog>
 <dialog class="flip" id="flip" aria-label="Book preview">
@@ -1683,6 +1771,7 @@ function paintHow(){
   ps[0].textContent=t.slice(0,i+1);ps[1].textContent=t.slice(i+2);
   src.hidden=true;how.hidden=false;
 }
+for (const [l, d] of Object.entries({"en":{"nav_test":"Level test"},"de":{"nav_test":"Niveautest"},"fr":{"nav_test":"Test de niveau"},"es":{"nav_test":"Test de nivel"},"it":{"nav_test":"Test di livello"},"ru":{"nav_test":"Тест уровня"}})) if (I18N[l]) Object.assign(I18N[l], d);
 function applyLang(lang){
   const dict=I18N[lang]||I18N.en;
   document.documentElement.lang=lang;
@@ -3240,4 +3329,5 @@ const pvPages = (b) => Array.from({length: PREVIEW[b.code][0]}, (_, i) => `previ
   addEventListener('hashchange',go);
 })();
 </script>
+<script src="js/level-word.js"></script>
 </body></html>
