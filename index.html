@@ -923,7 +923,7 @@ html body .hero .cta a.btn[href="#books"]{background:#2B4272!important;border-co
 .lt-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
 .lt-note{margin:16px 0 0;color:var(--ink2)}
 .lt-again{appearance:none;margin-top:10px;padding:10px 0;min-height:44px;border:0;background:none;color:var(--navy);font:700 1rem/1 var(--body);text-decoration:underline;text-underline-offset:3px;cursor:pointer}
-.foot-legal{margin-top:6px}.foot-legal span{white-space:nowrap}
+.foot-legal{margin-top:6px}.foot .wrap{text-wrap:balance}
 @media (max-width:860px){
  .lt-grid{grid-template-columns:1fr;gap:36px}
  .wotd{order:-1;margin-top:0}
@@ -939,12 +939,12 @@ html body .hero .cta a.btn[href="#books"]{background:#2B4272!important;border-co
 </style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
-{"@type":"Person","@id":"https://juliamirkuenglish.com/#person","name":"Iuliia Mirku","alternateName":"Julia Mirku","jobTitle":"English Language Trainer","url":"https://juliamirkuenglish.com/","email":"mailto:mirkujulia@gmail.com","image":"https://juliamirkuenglish.com/img/portrait.png","knowsLanguage":"en","description":"Online one-to-one English lessons for adults: Business English, Cambridge exam preparation, General English and speaking fluency. Workbooks and graded readers.",
+{"@type":"Person","@id":"https://juliamirkuenglish.com/#person","name":"Julia Mirku","jobTitle":"English Language Trainer","url":"https://juliamirkuenglish.com/","email":"mailto:mirkujulia@gmail.com","image":"https://juliamirkuenglish.com/img/portrait.png","knowsLanguage":"en","description":"Online one-to-one English lessons for adults: Business English, Cambridge exam preparation, General English and speaking fluency. Workbooks and graded readers.",
 "makesOffer":[
 {"@type":"Offer","itemOffered":{"@type":"Service","name":"Business English","serviceType":"Online one-to-one English lessons"}},
 {"@type":"Offer","itemOffered":{"@type":"Service","name":"Cambridge Exam Preparation","serviceType":"Online one-to-one English lessons","description":"C1 Advanced (CAE), B2 First (FCE), B1 Preliminary (PET) and A2 Key (KET)"}},
 {"@type":"Offer","itemOffered":{"@type":"Service","name":"General English and speaking fluency","serviceType":"Online one-to-one English lessons"}}]},
-{"@type":"Organization","@id":"https://juliamirkuenglish.com/#business","name":"Iuliia Mirku","description":"Sole proprietorship (Einzelunternehmen), Commercial Register of the Canton of St. Gallen","url":"https://juliamirkuenglish.com/","email":"mailto:mirkujulia@gmail.com","founder":{"@id":"https://juliamirkuenglish.com/#person"},"identifier":{"@type":"PropertyValue","propertyID":"UID","value":"CHE-362.071.306"}},
+{"@type":"Organization","@id":"https://juliamirkuenglish.com/#business","name":"Julia Mirku","legalName":"Iuliia Mirku","description":"Sole proprietorship (Einzelunternehmen), Commercial Register of the Canton of St. Gallen","url":"https://juliamirkuenglish.com/","email":"mailto:mirkujulia@gmail.com","founder":{"@id":"https://juliamirkuenglish.com/#person"},"identifier":{"@type":"PropertyValue","propertyID":"UID","value":"CHE-362.071.306"}},
 {"@type":"WebSite","@id":"https://juliamirkuenglish.com/#website","url":"https://juliamirkuenglish.com/","name":"Julia Mirku — English Language Trainer","inLanguage":"en-GB","publisher":{"@id":"https://juliamirkuenglish.com/#business"}}
 ]}
 </script>
@@ -1651,7 +1651,7 @@ html body .hero .cta a.btn[href="#books"]{background:#2B4272!important;border-co
   </div>
 </section>
 </main>
-<footer class="foot"><div class="wrap" data-i18n="footer_note">Julia Mirku · English teacher · Online, worldwide</div><div class="wrap foot-legal" translate="no"><span>Iuliia Mirku</span> · <span>Sole proprietorship (Einzelunternehmen)</span> · <span>Commercial Register, Canton of St. Gallen</span> · <span>UID CHE-362.071.306</span></div></footer>
+<footer class="foot"><div class="wrap" data-i18n="footer_note">Julia Mirku · English teacher · Online, worldwide</div><div class="wrap foot-legal" translate="no"><a href="impressum.html" title="Legal notice">Impressum</a> · <a href="datenschutz.html" title="Privacy policy">Datenschutz</a></div></footer>
 <dialog class="lb" id="lb" aria-label="Certificate"><button class="lb-close" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button><img src="" alt=""></dialog>
 <dialog id="dlg" aria-labelledby="dlg-title"><button class="close" id="dlg-close" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button><div class="sheet" id="sheet"></div></dialog>
 <dialog class="flip" id="flip" aria-label="Book preview">
