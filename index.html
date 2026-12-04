@@ -958,6 +958,21 @@ html body .hero .cta a.btn[href="#books"]{background:#2B4272!important;border-co
  #services .acc-panel-inner{flex:1;justify-content:space-between}
 }
 </style>
+<style id="julia-04-12b">
+/* Julia 04.12: services — text left, small picture right, cards lower (not square) */
+#services .acc-panel-inner{flex-direction:row-reverse!important;align-items:flex-start;gap:22px}
+#services .acc-copy{flex:1 1 auto;min-width:0}
+#services .acc-illus{flex:0 0 120px;width:120px;margin-top:4px}
+#services .acc-illus svg{max-height:none}
+@media (max-width:860px){
+ #services .acc{align-items:flex-start}
+ #services .acc-item{position:relative}
+ #services .acc-head{padding-right:84px!important;min-height:76px}
+ #services .acc-illus{position:absolute;top:14px;right:16px;width:62px;margin:0}
+ #services .acc-panel-inner{gap:0!important}
+ #services .acc-num{flex:0 0 auto}
+}
+</style>
 </head>
 <body id="top">
 <header><div class="wrap">
