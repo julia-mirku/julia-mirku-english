@@ -959,18 +959,30 @@ html body .hero .cta a.btn[href="#books"]{background:#2B4272!important;border-co
 }
 </style>
 <style id="julia-04-12b">
-/* Julia 04.12: services — text left, small picture right, cards lower (not square) */
-#services .acc-panel-inner{flex-direction:row-reverse!important;align-items:flex-start;gap:22px}
-#services .acc-copy{flex:1 1 auto;min-width:0}
-#services .acc-illus{flex:0 0 120px;width:120px;margin-top:4px}
+/* Julia 04.12: services — 3 cards in one row with a small picture by the heading; "Also available" full width below */
+#services .acc-item{position:relative}
+#services .acc-num{flex:0 0 auto}
 #services .acc-illus svg{max-height:none}
+#services .acc-item:not(:nth-child(4)) .acc-head{padding-right:96px!important;min-height:86px}
+#services .acc-item:not(:nth-child(4)) .acc-illus{position:absolute;top:16px;right:18px;width:74px;margin:0}
+#services .acc-item:not(:nth-child(4)) .acc-panel-inner,.js #services .acc-item:not(:nth-child(4)) .acc-panel-inner{display:block!important}
+@media (min-width:861px) and (max-width:1100px){#services .acc{grid-template-columns:1fr!important}}
+@media (min-width:1101px){
+ #services .acc{grid-template-columns:repeat(3,minmax(0,1fr))!important}
+}
+@media (min-width:861px){
+ #services .acc-item:nth-child(4){grid-column:1/-1}
+ #services .acc-item:nth-child(4) .acc-panel-inner{flex-direction:row-reverse!important;align-items:center;gap:26px}
+ #services .acc-item:nth-child(4) .acc-copy{flex:1 1 auto;min-width:0;display:grid;grid-template-columns:1fr 1fr;gap:16px}
+ #services .acc-item:nth-child(4) .acc-copy p{margin:0!important}
+ #services .acc-item:nth-child(4) .acc-illus{flex:0 0 130px;width:130px}
+}
 @media (max-width:860px){
  #services .acc{align-items:flex-start}
- #services .acc-item{position:relative}
  #services .acc-head{padding-right:84px!important;min-height:76px}
  #services .acc-illus{position:absolute;top:14px;right:16px;width:62px;margin:0}
- #services .acc-panel-inner{gap:0!important}
- #services .acc-num{flex:0 0 auto}
+ #services .acc-item:not(:nth-child(4)) .acc-illus{top:14px;right:16px;width:62px}
+ #services .acc-panel-inner,.js #services .acc-panel-inner{display:block!important}
 }
 </style>
 </head>
