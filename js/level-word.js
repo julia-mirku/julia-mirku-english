@@ -185,7 +185,7 @@
         '<div class="lt-res-head"><span class="lt-badge">' + esc(R.lv) + '</span><div><p class="lt-res-t">Your rough level: ' + esc(R.lv) + ' · ' + esc(R.t) + '</p><p class="lt-score">' + score + ' out of ' + QUESTIONS.length + ' correct</p></div></div>' +
         '<p class="lt-advice">' + esc(R.p) + '</p>' +
         (bks ? '<p class="lt-sub">Books from my shop for your level</p><ul class="lt-books">' + bks + '</ul>' : '') +
-        '<div class="lt-cta"><a class="btn" href="#books">See all books</a><a class="btn2" href="#contact">Book a free trial lesson</a></div>' +
+        '<div class="lt-cta"><a class="btn" href="./#books">See all books</a><a class="btn2" href="#contact">Book a free trial lesson</a></div>' +
         '<p class="lt-note">Eight questions give only a rough picture. In a free 30-minute trial lesson we’ll find your level properly.</p>' +
         '<button type="button" class="lt-again">Take the test again</button>' +
       '</div>';
