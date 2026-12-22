@@ -30,6 +30,9 @@ p,dt,dd,.sub{text-wrap:pretty}
 .back{display:inline-block;margin-top:32px;padding:10px 0;font-weight:700}
 .foot{padding:26px 0;border-top:1px solid var(--line);background:var(--band);font-size:.9rem;color:var(--ink2);text-align:center}
 .foot .wrap{text-wrap:balance}.foot-legal{margin-top:6px}.foot a{color:inherit}
+/* 22.12.2026: footer slimmer, one line from 768px */
+.foot{padding:14px 0 calc(14px + env(safe-area-inset-bottom))}.foot-legal{margin-top:0}.foot-legal a{display:inline-block;padding:11px 0;margin:-11px 0}
+@media (min-width:768px){.foot{padding:16px 0 calc(16px + env(safe-area-inset-bottom))}.foot .wrap{display:inline;padding:0;margin:0}.foot .foot-legal{white-space:nowrap}.foot .wrap:first-child::after{content:" \0000b7  "}}
 @media (max-width:560px){dl div{grid-template-columns:1fr}main{padding-top:28px}}
 </style>
 </head>
