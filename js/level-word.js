@@ -75,7 +75,7 @@
     { lv: 'A2', q: 'I ___ to Spain last summer.', o: ['go', 'have gone', 'went', 'was go'], a: 2,
       why: '“Last summer” is a finished time, so we use the past simple: went.' },
     { lv: 'A2', q: 'She’s lived in this flat ___ 2019.', o: ['for', 'since', 'from', 'during'], a: 1,
-      why: '“Since” goes with a point in time (since 2019), “for” with a period (for six years).' },
+      why: '“Since” goes with a point in time (since 2019), “for” with a period (for several years).' },
     { lv: 'B1', q: 'If it rains tomorrow, we ___ at home.', o: ['stay', 'will stay', 'would stay', 'stayed'], a: 1,
       why: 'A real possibility in the future: if + present simple, then will + verb.' },
     { lv: 'B1', q: 'The meeting has been ___ until next Friday.', o: ['put off', 'put out', 'put up', 'put away'], a: 0,
